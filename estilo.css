@@ -8,14 +8,7 @@
   --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
   color-scheme:dark;
 }
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
-  --bg:#f2f5fa; --surface:#ffffff; --surface-2:#e8edf5; --line:rgba(20,35,70,.12);
-  --fg:#0d1526; --muted:#55627a; --gold:#a87a00; --gold-ink:#ffffff; --water:#1d7ea6;
-  --ok:#14885a; --wip:#b45f00; color-scheme:light}}
-:root[data-theme="light"]{
-  --bg:#f2f5fa; --surface:#ffffff; --surface-2:#e8edf5; --line:rgba(20,35,70,.12);
-  --fg:#0d1526; --muted:#55627a; --gold:#a87a00; --gold-ink:#ffffff; --water:#1d7ea6;
-  --ok:#14885a; --wip:#b45f00; color-scheme:light}
+/* Siempre oscuro: el sitio no cambia a modo claro aunque el equipo del visitante lo use. */
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
